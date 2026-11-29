@@ -25,15 +25,20 @@ Prefer no installer? `FortniteLobbyLookup-win-Portable.zip` runs from any folder
 
 ## Updates
 
-The app checks GitHub for a new version quietly when it starts. You can also open **Settings (the gear) -> Check for updates -> Update now**: it downloads only what changed, installs, and restarts. Your settings and key are kept. You can turn the automatic check off in Settings.
+When you open the app it checks GitHub quietly. If there is a newer version, a green **Update now** button appears at the top (and the app asks "A new version is available: Update now / Later"). Update now downloads only what changed, installs, and restarts; your settings and key are kept. You can also use **Settings (the gear) -> Check for updates**, and turn the automatic check off there.
+
+![Update available: the green Update now button](screenshots/update-available.png)
 
 ## Optional: get your own free stats key (about 2 minutes)
 
 Without a key the app still shows the whole lobby, kills, squads, platforms and eliminations. A free **fortnite-api.com** key adds *hours played, wins and last-used input* for every player.
 
-1. Open the app -> **Settings (gear)** -> click **Get a free API key for additional stats** (opens <https://dash.fortnite-api.com/account>).
-2. **Log in with Discord** and copy your key (it looks like `1a2b3c4d-1234-abcd-5678-1a2b3c4d5e6f`).
-3. Paste it into the box in Settings and press **Test**. If it works it is saved and the stats appear.
+fortnite-api.com signs you in with **Discord**, so you need a free Discord account (make one at [discord.com](https://discord.com) if you don't have one).
+
+1. Open the app -> **Settings (the gear)** -> click **Get a free API key for additional stats**. It opens <https://dash.fortnite-api.com/account>.
+2. Click **Login via Discord** and sign in / authorize with your Discord account.
+3. Once you're signed in, copy your **API key** from that account page (it looks like `1a2b3c4d-1234-abcd-5678-1a2b3c4d5e6f`).
+4. Paste it into the box in Settings and press **Test**. If it works it is saved and the stats appear.
 
 Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is only sent to fortnite-api.com. The app is gentle with the service: one request at a time, results are remembered for 6 hours, and it stops at 150 lookups per hour (the service allows far more, per key). Each person uses their own key, so nobody shares a limit.
 
@@ -46,7 +51,7 @@ Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is on
 
 ## Support
 
-Enjoying the app? Donations help with future updates and support: **[Donate with PayPal](https://paypal.me/kookiesfit)**. Completely optional.
+Enjoying the app? Donations help with future updates and support: **[Donate](https://streamlabs.com/ip3ngi/tip)**. Completely optional.
 
 ## Troubleshooting
 
