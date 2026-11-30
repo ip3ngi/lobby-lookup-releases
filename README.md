@@ -84,9 +84,12 @@ fortnite-api.com signs you in with **Discord**, so you need a free Discord accou
 Doing it by hand:
 
 1. Open the app -> **Settings (the gear)** -> click **Get a free API key for additional stats**. It opens <https://dash.fortnite-api.com/account>.
-2. Click **Login via Discord** and sign in / authorize with your Discord account.
-3. Once you're signed in, copy your **API key** from that account page (it looks like `1a2b3c4d-1234-abcd-5678-1a2b3c4d5e6f`).
-4. Paste it into the box in Settings and press **Test**. If it works it is saved and the stats appear.
+2. Click **Login via Discord** and allow it.
+3. A login code appears. It expires in about a minute, so be quick: click **COPY COMMAND**, then **Join here** and **Accept Invite** to join their Discord.
+4. In Discord, click **#commands** in the left list, paste the command into the message box and press **Enter**. Wait for "Successfully logged in".
+5. Go back to the key page: your **API key** appears (it looks like `1a2b3c4d-1234-abcd-5678-1a2b3c4d5e6f`). Copy it, paste it into Settings and press **Test**. If the page says the code expired, click **RETRY** and repeat steps 3-4.
+
+Stuck? See the [step-by-step help page](docs/api-key-help.md) (also linked from the app: **Stuck? Watch how**).
 
 Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is only sent to fortnite-api.com. The app is gentle with the service: one request at a time, results are remembered for 6 hours, and it stops at 150 lookups per hour (the service allows far more, per key). Each person uses their own key, so nobody shares a limit.
 

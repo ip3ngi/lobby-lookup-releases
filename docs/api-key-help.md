@@ -1,0 +1,80 @@
+# How to get your free stats key (step by step)
+
+Lobby Lookup works without a key, but a **free fortnite-api.com key** adds every player's **hours, wins and controller / keyboard**. Getting one takes about 3 minutes. You need a free Discord account.
+
+## ▶ Watch how (1 minute)
+
+<!-- VIDEO: walkthrough clip (50 s, no sound) -->
+[![Watch the 1-minute video: how to get your free Fortnite API key](img/video-thumb.png)](https://github.com/ip3ngi/lobby-lookup-releases/blob/main/docs/api-key-walkthrough.mp4)
+
+<video src="https://github.com/ip3ngi/lobby-lookup-releases/raw/main/docs/api-key-walkthrough.mp4" controls width="720"></video>
+
+**[Watch the video](https://github.com/ip3ngi/lobby-lookup-releases/blob/main/docs/api-key-walkthrough.mp4)** · [Download the video (mp4)](https://github.com/ip3ngi/lobby-lookup-releases/raw/main/docs/api-key-walkthrough.mp4)
+
+*(In the video the numbers start once the key page is open, so its "1" is step 2 below.)*
+
+---
+
+## The steps
+
+When you open Lobby Lookup without a key, this window appears. (Skipped it? Click the amber **Set up your free API key** link at the top of the app, or **Settings → Set up API key step by step**.)
+
+![The Lobby Lookup setup window](img/wizard.png)
+
+### 1. Click the green "Get my free key" button
+It opens the key page, <https://dash.fortnite-api.com/account>, in your browser.
+
+### 2. Click "Login via Discord" and allow it
+No Discord account? You can make a free one on that screen.
+
+![Click LOGIN VIA DISCORD](img/step2-login-via-discord.png)
+
+### 3. Be quick: copy the command and join their Discord
+A **login code** appears. **It expires in about a minute**, so do steps 3 and 4 right away.
+
+1. Click **COPY COMMAND**. Keep this page open.
+
+   ![Click COPY COMMAND](img/step3-copy-command.png)
+2. Click **Join here**.
+
+   ![Click Join here](img/step3-join-here.png)
+3. Click **Accept Invite** (joining is free).
+
+   ![Click Accept Invite](img/step3-accept-invite.png)
+
+### 4. In Discord: paste the command in #commands and press Enter
+1. Discord opens in the #info channel. Click **#commands** in the list on the left.
+
+   ![Open the #commands channel](img/step4-commands-channel.png)
+2. Click the message box at the bottom and press **Ctrl+V**. The `/login code: …` command fills in by itself.
+
+   ![Paste the command](img/step4-paste.png)
+3. Press **Enter**. Wait for the reply **"Successfully logged in, you can continue on the dashboard."**
+
+   ![Press Enter and wait for Successfully logged in](img/step4-press-enter.png)
+
+### 5. Go back to the key page and copy your key
+Go back to the browser tab with the key page. Your **API key** appears (refresh the page if it doesn't). Click **COPY**.
+
+![Click COPY next to your API key](img/step5-copy-key.png)
+
+Lobby Lookup fills the key in by itself, tests it and shows a green check. Press **Save and continue**. Done!
+
+![Key found and working](img/wizard-key-found.png)
+
+---
+
+## Stuck?
+
+* **"Your login code expired."** You took longer than about a minute. Click **RETRY** on the key page, then do steps 3 and 4 again with the new command.
+* **The app says "That's the Discord login command, not your key."** You copied the command. Paste it in Discord's **#commands** channel (step 4), then come back for the key.
+
+  ![The app reminds you where the command goes](img/wizard-login-command.png)
+* **The key didn't fill in by itself.** Click in the box in the setup window, press **Ctrl+V**, then **Test key**.
+* **"This key isn't valid."** Copy it again with the **COPY** button, so you get the whole key.
+* **Can't find #commands?** Scroll the channel list on the left of the Fortnite-API.com server.
+* Still stuck? In Lobby Lookup use **Settings → Report a bug**, or message [@ip3ngi](https://x.com/ip3ngi) on X. **Never post your API key** anywhere.
+
+Your key stays on your PC and is only sent to fortnite-api.com. Each person uses their own free key.
+
+[← Back to Lobby Lookup](../README.md)
