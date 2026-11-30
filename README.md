@@ -51,7 +51,8 @@ Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is on
 * Replays are read from your PC and never uploaded.
 * Without a key the app makes no stats requests at all. With a key it sends the Epic account IDs of the players in your last match to fortnite-api.com to get their public stats.
 * The update check contacts GitHub only.
-* Settings, key and cache live in `%APPDATA%\FortniteLobbyLookup`. Uninstalling the app keeps them; delete that folder to remove everything.
+* Settings, key, cache and a local log live in `%APPDATA%\FortniteLobbyLookup`. The log is only on your PC unless you send a bug report. Report a bug copies a redacted log (no API key, no Epic account IDs, no Windows user name in paths) into a zip on your Desktop — it does not upload anything by itself.
+* Uninstalling the app keeps that folder; delete it to remove everything.
 
 ## Support
 
@@ -63,6 +64,7 @@ Enjoying the app? Donations help with future updates and support. Press **Donate
 * *"Newest replay is still being recorded"*: Fortnite is still writing the current match. The app shows the previous one and refreshes when it finishes.
 * *A yellow "Format check" banner after a Fortnite update*: Fortnite changed its replay format; some columns may be wrong until the app is updated. Use Check for updates.
 * *Stats show a dash*: add a key (above), or the player's stats are private.
+* *Something else went wrong*: Settings (the gear) → **Report a bug**. That saves a zip to your Desktop and opens a short form on GitHub. Drag the zip onto the page and describe what happened. Don't paste your API key. If you don't have a GitHub account, send the same zip to [@ip3ngi](https://x.com/ip3ngi) on X.
 
 ## License
 
