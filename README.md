@@ -16,8 +16,9 @@ It never injects anything into Fortnite and never touches the game's files or an
 
 **After a match, you get:**
 
-* A banner naming who eliminated you, and their platform. In team modes, their squad is listed too. The killer's row is highlighted. If you won, it says Victory Royale.
-* Who you eliminated, and your own squad.
+* A banner naming who eliminated you, and their platform. The killer's row is highlighted. If you won, it says Victory Royale.
+* **In Duos, Trios and Squads: the whole squad that eliminated you, plus everyone on your own team**, so you can look up anyone you played with or against.
+* Who you eliminated.
 * A lobby breakdown: how many real players (by platform — PC, PlayStation, Xbox, Switch, Switch 2, and Mobile), plus bots and NPCs.
 * Platform, squad, and kills this match for those players, all from the replay.
 * Click a player name to open them on Fortnite Tracker.
