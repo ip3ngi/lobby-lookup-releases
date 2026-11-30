@@ -36,7 +36,7 @@ It never injects anything into Fortnite and never touches the game's files or an
 * Click a player name to open them on Fortnite Tracker.
 * Your own line at the top: name, kills, squad, hours and wins. When Fortnite's log has it, also the match server and your ping.
 
-**Optional stats key.** Without a key, everything above still works; hours, wins and input show a dash. A free [fortnite-api.com](https://dash.fortnite-api.com/account) key adds each player's Battle Royale hours and wins, how they compare to you, and last-used input (KBM, Controller, or Touch, when the API has it). Lookups are cached for 6 hours and capped at 150 per hour. Steps to get a key are below.
+**Optional stats key.** Without a key, everything above still works; hours, wins and input show a dash. A free [fortnite-api.com](https://dash.fortnite-api.com/account) key adds each player's Battle Royale hours and wins, how they compare to you, and last-used input (KBM, Controller, or Touch, when the API has it). Lookups are cached for 6 hours and capped at 150 per hour. The first time you open the app, a short setup walks you through getting one (steps are also below).
 
 **Also in the app:**
 
@@ -78,6 +78,10 @@ When you open the app it checks GitHub quietly. If there is a newer version, a g
 Without a key the app still shows the whole lobby, kills, squads, platforms and eliminations. A free **fortnite-api.com** key adds *hours played, wins and last-used input* for every player.
 
 fortnite-api.com signs you in with **Discord**, so you need a free Discord account (make one at [discord.com](https://discord.com) if you don't have one).
+
+**The first time you open the app it walks you through this.** A short setup window opens with a big **Get my free key** button; after you copy your key it fills it in by itself, tests it and shows a green check. Press **Save and continue** and the stats appear. If you skip it, the amber **Set up your free API key** link at the top of the app (or Settings -> **Set up API key step by step**) opens it again.
+
+Doing it by hand:
 
 1. Open the app -> **Settings (the gear)** -> click **Get a free API key for additional stats**. It opens <https://dash.fortnite-api.com/account>.
 2. Click **Login via Discord** and sign in / authorize with your Discord account.
