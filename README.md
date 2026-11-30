@@ -1,10 +1,41 @@
 # Fortnite Lobby Lookup
 
-See what happened in your last Fortnite match in one window: **who eliminated you** (and their squad), **who you eliminated**, your squad, and a **lobby breakdown** (real players by platform, bots, NPCs). Optional: add a free key to also see each player's **hours, wins and last-used input**.
-
-It reads the replay file Fortnite already saves on your PC. Nothing is injected into Fortnite and nothing touches the game's files or anti-cheat.
+See who eliminated you — and the rest of the lobby — in one click.
 
 > Unofficial fan tool. Not affiliated with or endorsed by Epic Games.
+
+## The problem
+
+If someone eliminates you in Fortnite, finding out anything about them is a chore. You have to remember their name — or open the replay in-game just to look it up — then type it into a tracker website, check whether they were on controller, and dig through their hours and stats.
+
+## What Lobby Lookup does
+
+Lobby Lookup does that in one click. It automatically reads the replay Fortnite already saved on your PC, parses it, and shows who eliminated you plus the lobby info you care about. No remembering names, no hunting through the replay, no typing into a website.
+
+It never injects anything into Fortnite and never touches the game's files or anti-cheat. It runs on your PC; you don't need an account to use it.
+
+**After a match, you get:**
+
+* A banner naming who eliminated you, and their platform. In team modes, their squad is listed too. The killer's row is highlighted. If you won, it says Victory Royale.
+* Who you eliminated, and your own squad.
+* A lobby breakdown: how many real players (by platform — PC, PlayStation, Xbox, Switch, Switch 2, and Mobile), plus bots and NPCs.
+* Platform, squad, and kills this match for those players, all from the replay.
+* Click a player name to open them on Fortnite Tracker.
+* Your own line at the top: name, kills, squad, hours and wins. When Fortnite's log has it, also the match server and your ping.
+
+**Optional stats key.** Without a key, everything above still works; hours, wins and input show a dash. A free [fortnite-api.com](https://dash.fortnite-api.com/account) key adds each player's Battle Royale hours and wins, how they compare to you, and last-used input (KBM, Controller, or Touch, when the API has it). Lookups are cached for 6 hours and capped at 150 per hour. Steps to get a key are below.
+
+**Also in the app:**
+
+* Opens your newest finished replay automatically, and reloads when a new one finishes. Turn on Fortnite → Settings → Game → Replays → Record Replays first (it's off by default).
+* **Open replays** lists saved matches, newest first, so you can pick an older one. It also has **Open folder in Explorer**.
+* **Delete replays** asks for confirmation before removing the `.replay` files in that folder.
+* Auto-updates from GitHub: a green **Update now** button appears when a new version is out.
+* Custom colors in Settings, with **Reset colors to default**.
+* **Report a bug** in Settings → Help saves a log zip to your Desktop and opens a short form on GitHub. The zip never includes your API key, cache, or replay files.
+* A green **[by ip3ngi](https://x.com/ip3ngi)** link next to the title opens the maker's X profile.
+* **Donate** at the top of the window or in Settings ([Buy Me a Coffee](https://buymeacoffee.com/ip3ngi)). Completely optional.
+* Optional: minimize and close to the system tray.
 
 ## What it looks like
 
