@@ -63,3 +63,7 @@ Enjoying the app? Donations help with future updates and support. Press **Donate
 * *"Newest replay is still being recorded"*: Fortnite is still writing the current match. The app shows the previous one and refreshes when it finishes.
 * *A yellow "Format check" banner after a Fortnite update*: Fortnite changed its replay format; some columns may be wrong until the app is updated. Use Check for updates.
 * *Stats show a dash*: add a key (above), or the player's stats are private.
+
+## License
+
+Fortnite Lobby Lookup is free to download and use. All rights reserved. Not affiliated with Epic Games.
