@@ -23,6 +23,8 @@ It reads the replay file Fortnite already saves on your PC. Nothing is injected 
 
 **Open replays** (at the top) drops a list of the `.replay` files in that folder so you can pick an older match. It also has **Open folder in Explorer**. This does not freeze the app.
 
+A green **by ip3ngi** link next to the title opens the maker's X profile.
+
 Prefer no installer? `FortniteLobbyLookup-win-Portable.zip` runs from any folder (it won't auto-update).
 
 ## Updates
