@@ -49,6 +49,7 @@ It never injects anything into Fortnite and never touches the game's files or an
 * A green **[by ip3ngi](https://x.com/ip3ngi)** link next to the title opens the maker's X profile.
 * **Donate** at the top of the window or in Settings ([Buy Me a Coffee](https://buymeacoffee.com/ip3ngi)). Completely optional.
 * Optional: minimize and close to the system tray.
+* **Reset to new user** (small link in Settings → Help) starts over like a fresh install: it removes your key, settings, cache and log (never your replays) and reopens the key setup.
 
 ## What it looks like
 
@@ -99,7 +100,7 @@ Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is on
 * Without a key the app makes no stats requests at all. With a key it sends the Epic account IDs of the players in your last match to fortnite-api.com to get their public stats.
 * The update check contacts GitHub only.
 * Settings, key, cache and a local log live in `%APPDATA%\FortniteLobbyLookup`. The log is only on your PC unless you send a bug report. Report a bug copies a redacted log (no API key, no Epic account IDs, no Windows user name in paths) into a zip on your Desktop — it does not upload anything by itself.
-* Uninstalling the app keeps that folder; delete it to remove everything.
+* Uninstalling the app keeps that folder (so a reinstall keeps your key and settings). To start over, use Settings → Help → **Reset to new user**, or delete the folder.
 
 ## Support
 
