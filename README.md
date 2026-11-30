@@ -21,6 +21,8 @@ It reads the replay file Fortnite already saves on your PC. Nothing is injected 
 3. **Windows SmartScreen may say "Windows protected your PC / Unknown publisher".** The installer isn't code-signed yet. Click **More info -> Run anyway**. (Brand-new apps show this until Windows has seen enough downloads.)
 4. In Fortnite turn on **Settings -> Game -> Replays -> Record Replays** (it is off by default). Play a match; the app shows the newest finished one. It also reloads by itself when a new replay finishes.
 
+**Open replays** (at the top) drops a list of the `.replay` files in that folder so you can pick an older match. It also has **Open folder in Explorer**. This does not freeze the app.
+
 Prefer no installer? `FortniteLobbyLookup-win-Portable.zip` runs from any folder (it won't auto-update).
 
 ## Updates
