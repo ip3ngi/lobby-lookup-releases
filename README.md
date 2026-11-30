@@ -96,7 +96,9 @@ Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is on
 
 ## Support
 
-Enjoying the app? Donations help with future updates and support. Press **Donate** at the top of the window or in Settings, or use **[this link](https://buymeacoffee.com/ip3ngi)**. Completely optional.
+If you find this tool useful and it solves the same problem for you, please consider donating. Donations are never required, but they're always appreciated and help with future updates. Press **Donate** at the top of the window or in Settings, or use **[this link](https://buymeacoffee.com/ip3ngi)**.
+
+Thank you for your support!
 
 ## Troubleshooting
 
