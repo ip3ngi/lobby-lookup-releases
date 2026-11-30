@@ -1,6 +1,8 @@
 # How to get your free stats key (step by step)
 
-Lobby Lookup works without a key, but a **free fortnite-api.com key** adds every player's **hours, wins and controller / keyboard**. Getting one takes about 3 minutes. You need a free Discord account.
+Lobby Lookup needs a **free fortnite-api.com key** to show every player's **hours, wins and controller / keyboard**. Everyone sets up their own key once; it takes about 3 minutes. You need a free Discord account.
+
+*Installing and Windows says "Windows protected your PC"? See [SmartScreen: More info → Run anyway](smartscreen.md).*
 
 ## ▶ Watch how (1 minute)
 
