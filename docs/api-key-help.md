@@ -4,12 +4,11 @@ Lobby Lookup works without a key, but a **free fortnite-api.com key** adds every
 
 ## ▶ Watch how (1 minute)
 
-<!-- VIDEO: walkthrough clip (50 s, no sound) -->
-[![Watch the 1-minute video: how to get your free Fortnite API key](img/video-thumb.png)](https://github.com/ip3ngi/lobby-lookup-releases/blob/main/docs/api-key-walkthrough.mp4)
+<!-- VIDEO: walkthrough clip (50 s, no sound). GitHub does not embed repo-hosted videos inline; the animation below plays on this page; clicking it opens the sharp mp4. -->
+[![1-minute walkthrough: how to get your free Fortnite API key (plays right here)](img/api-key-walkthrough.gif)](https://github.com/ip3ngi/lobby-lookup-releases/blob/main/docs/api-key-walkthrough.mp4)
 
-<video src="https://github.com/ip3ngi/lobby-lookup-releases/raw/main/docs/api-key-walkthrough.mp4" controls width="720"></video>
 
-**[Watch the video](https://github.com/ip3ngi/lobby-lookup-releases/blob/main/docs/api-key-walkthrough.mp4)** · [Download the video (mp4)](https://github.com/ip3ngi/lobby-lookup-releases/raw/main/docs/api-key-walkthrough.mp4)
+The animation above plays by itself. For the sharp version: **[Watch the video](https://github.com/ip3ngi/lobby-lookup-releases/blob/main/docs/api-key-walkthrough.mp4)** · [Download the video (mp4)](https://github.com/ip3ngi/lobby-lookup-releases/raw/main/docs/api-key-walkthrough.mp4)
 
 *(In the video the numbers start once the key page is open, so its "1" is step 2 below.)*
 
