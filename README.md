@@ -1,16 +1,28 @@
 # Fortnite Lobby Lookup
 
-See who eliminated you — and the rest of the lobby — in one click.
+See who eliminated you — and the rest of the lobby — in one click. Free.
+
+**[⬇ Download the latest version](https://github.com/ip3ngi/lobby-lookup-releases/releases/latest)** (Windows 10/11)
 
 > Unofficial fan tool. Not affiliated with or endorsed by Epic Games.
 
-## The problem
+## Why I built it
 
-If someone eliminates you in Fortnite, finding out anything about them is a chore. You have to remember their name — or open the replay in-game just to look it up — then type it into a tracker website, check whether they were on controller, and dig through their hours and stats.
+I kept getting eliminated and wondering: who was that? Were they on controller? Are they a sweat with thousands of hours, or did I just get unlucky? Finding out was a chore every single time.
+
+**Without Lobby Lookup:**
+1. Remember the player's name, or open the replay in Fortnite and scrub through it to find it.
+2. Type the name into a tracker website.
+3. Hunt for their input (controller or keyboard), hours and wins.
+4. Do it all again for their teammates.
+
+**With Lobby Lookup:** one click. That's it.
+
+I built this to solve that problem for myself, and it completely did. Now it's free for everyone.
 
 ## What Lobby Lookup does
 
-Lobby Lookup does that in one click. It automatically reads the replay Fortnite already saved on your PC, parses it, and shows who eliminated you plus the lobby info you care about. No remembering names, no hunting through the replay, no typing into a website.
+It automatically reads the replay Fortnite already saved on your PC and shows who eliminated you, their squad, your squad, and the whole lobby, with stats, right on one screen. No remembering names, no hunting through the replay, no websites, no typing.
 
 It never injects anything into Fortnite and never touches the game's files or anti-cheat. It runs on your PC; you don't need an account to use it.
 
@@ -52,10 +64,6 @@ It never injects anything into Fortnite and never touches the game's files or an
 2. Run it. It installs just for you (no admin password needed) and starts the app. A Start menu / desktop shortcut is created.
 3. **Windows SmartScreen may say "Windows protected your PC / Unknown publisher".** The installer isn't code-signed yet. Click **More info -> Run anyway**. (Brand-new apps show this until Windows has seen enough downloads.)
 4. In Fortnite turn on **Settings -> Game -> Replays -> Record Replays** (it is off by default). Play a match; the app shows the newest finished one. It also reloads by itself when a new replay finishes.
-
-**Open replays** (at the top) drops a list of the `.replay` files in that folder so you can pick an older match. It also has **Open folder in Explorer**. This does not freeze the app.
-
-A green **by ip3ngi** link next to the title opens the maker's X profile.
 
 Prefer no installer? `FortniteLobbyLookup-win-Portable.zip` runs from any folder (it won't auto-update).
 
