@@ -45,11 +45,12 @@ It never injects anything into Fortnite and never touches the game's files or an
 * **Delete replays** asks for confirmation before removing the `.replay` files in that folder.
 * **Keeps up with Fortnite.** The app updates itself from GitHub (a green **Update now** button pops up when a new version is out). When a Fortnite season or patch changes how replays work, the fix ships through that same one-click update, so you never have to reinstall.
 * Custom colors in Settings, with **Reset colors to default**.
-* **Report a bug** in Settings → Help saves a log zip to your Desktop and opens a short form on GitHub. The zip never includes your API key, cache, or replay files.
+* **Support** button at the top (also Settings → **Open Support**): help pages (key setup, video, "Windows protected your PC"), **Report a bug**, donate, and a small Testing area.
+* **Report a bug** (in Support) saves a log zip to your Desktop and opens a short form on GitHub. The zip never includes your API key, cache, or replay files.
 * A green **[by ip3ngi](https://x.com/ip3ngi)** link next to the title opens the maker's X profile.
-* **Donate** at the top of the window or in Settings ([Buy Me a Coffee](https://buymeacoffee.com/ip3ngi)). Completely optional.
+* **Donate** at the top of the window or in Support ([Buy Me a Coffee](https://buymeacoffee.com/ip3ngi)). Completely optional.
 * Optional: minimize and close to the system tray.
-* **Reset to new user** (small link in Settings → Help) starts over like a fresh install: it removes your key, settings, cache and log (never your replays) and reopens the key setup.
+* **Reset to new user** (small link in Support → Testing) starts over like a fresh install: it removes your key, settings, cache and log (never your replays) and reopens the key setup.
 
 ## What it looks like
 
@@ -100,11 +101,11 @@ Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is on
 * Without a key the app makes no stats requests at all. With a key it sends the Epic account IDs of the players in your last match to fortnite-api.com to get their public stats.
 * The update check contacts GitHub only.
 * Settings, key, cache and a local log live in `%APPDATA%\FortniteLobbyLookup`. The log is only on your PC unless you send a bug report. Report a bug copies a redacted log (no API key, no Epic account IDs, no Windows user name in paths) into a zip on your Desktop — it does not upload anything by itself.
-* Uninstalling the app keeps that folder (so a reinstall keeps your key and settings). To start over, use Settings → Help → **Reset to new user**, or delete the folder.
+* Uninstalling the app keeps that folder (so a reinstall keeps your key and settings). To start over, use Support → Testing → **Reset to new user**, or delete the folder.
 
 ## Support
 
-If you find this tool useful and it solves the same problem for you, please consider donating. Donations are never required, but they're always appreciated and help with future updates. Press **Donate** at the top of the window or in Settings, or use **[this link](https://buymeacoffee.com/ip3ngi)**.
+If you find this tool useful and it solves the same problem for you, please consider donating. Donations are never required, but they're always appreciated and help with future updates. Press **Donate** at the top of the window or in Support, or use **[this link](https://buymeacoffee.com/ip3ngi)**.
 
 Thank you for your support!
 
@@ -115,7 +116,7 @@ Thank you for your support!
 * *A yellow "Format check" banner after a Fortnite update*: Fortnite changed its replay format; some columns may be wrong until the app is updated. Use Check for updates.
 * *Stats show a dash*: set up your free key (above), or the player's stats are private.
 * *"Windows protected your PC" when installing*: click **More info**, then **Run anyway** ([pictures](docs/smartscreen.md)).
-* *Something else went wrong*: Settings (the gear) → **Report a bug**. That saves a zip to your Desktop and opens a short form on GitHub. Drag the zip onto the page and describe what happened. Don't paste your API key. If you don't have a GitHub account, send the same zip to [@ip3ngi](https://x.com/ip3ngi) on X.
+* *Something else went wrong*: **Support** (top of the window) → **Report a bug**. That saves a zip to your Desktop and opens a short form on GitHub. Drag the zip onto the page and describe what happened. Don't paste your API key. If you don't have a GitHub account, send the same zip to [@ip3ngi](https://x.com/ip3ngi) on X.
 
 ## License
 

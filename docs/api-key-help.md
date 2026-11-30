@@ -71,7 +71,7 @@ Lobby Lookup fills the key in by itself, tests it and shows a green check. Press
 * **The app says "That's the Discord login command, not your key."** You copied the command. Paste it in Discord's **#commands** channel (step 4), then come back for the key.
 
   ![The app reminds you where the command goes](img/wizard-login-command.png)
-* **The key didn't fill in by itself.** Click in the box in the setup window, press **Ctrl+V**, then **Test key**.
+* **The key didn't fill in by itself.** Update to the latest version (2.1.15 fixed a bug where it never filled in). Or click **Paste key** next to the box (or click in the box and press **Ctrl+V**); it tests the key right away.
 * **"This key isn't valid."** Copy it again with the **COPY** button, so you get the whole key.
 * **Can't find #commands?** Scroll the channel list on the left of the Fortnite-API.com server.
 * Still stuck? In Lobby Lookup use **Settings → Report a bug**, or message [@ip3ngi](https://x.com/ip3ngi) on X. **Never post your API key** anywhere.
