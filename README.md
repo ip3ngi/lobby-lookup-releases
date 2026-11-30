@@ -31,7 +31,7 @@ It never injects anything into Fortnite and never touches the game's files or an
 * Opens your newest finished replay automatically, and reloads when a new one finishes. Turn on Fortnite → Settings → Game → Replays → Record Replays first (it's off by default).
 * **Open replays** lists saved matches, newest first, so you can pick an older one. It also has **Open folder in Explorer**.
 * **Delete replays** asks for confirmation before removing the `.replay` files in that folder.
-* Auto-updates from GitHub: a green **Update now** button appears when a new version is out.
+* **Keeps up with Fortnite.** The app updates itself from GitHub (a green **Update now** button pops up when a new version is out). When a Fortnite season or patch changes how replays work, the fix ships through that same one-click update, so you never have to reinstall.
 * Custom colors in Settings, with **Reset colors to default**.
 * **Report a bug** in Settings → Help saves a log zip to your Desktop and opens a short form on GitHub. The zip never includes your API key, cache, or replay files.
 * A green **[by ip3ngi](https://x.com/ip3ngi)** link next to the title opens the maker's X profile.
