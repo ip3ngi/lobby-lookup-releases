@@ -2,7 +2,7 @@
 
 See who eliminated you — and the rest of the lobby — in one click. Free.
 
-**[⬇ Download the latest version](https://github.com/ip3ngi/lobby-lookup-releases/releases/latest)** (Windows 10/11)
+**[Website](https://lobbylookup.com)** · **[⬇ Download the latest version](https://github.com/ip3ngi/lobby-lookup-releases/releases/latest)** (Windows 10/11)
 
 > Unofficial fan tool. Not affiliated with or endorsed by Epic Games.
 
