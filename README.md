@@ -54,7 +54,7 @@ It never injects anything into Fortnite and never touches the game's files or an
 
 ## What it looks like
 
-![Lobby Lookup with a free stats key](screenshots/with-key.png)
+![Lobby Lookup with a free stats key: find a player in this match, your squad, the squad that eliminated you, and every time you were eliminated (1st, 2nd)](screenshots/with-key.png)
 
 (Example screenshots use made-up player names and stats.)
 
