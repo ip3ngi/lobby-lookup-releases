@@ -1,6 +1,6 @@
-# How to get your free stats key (step by step)
+# Advanced: use your own stats key (optional)
 
-Lobby Lookup needs a **free fortnite-api.com key** to show every player's **hours, wins and controller / keyboard**. Everyone sets up their own key once; it takes about 3 minutes. You need a free Discord account.
+**You don't need this.** Lobby Lookup shows every player's hours, wins and controller / keyboard out of the box, with no key, no account and no Discord. This page is only for people who want their own free fortnite-api.com key as a backup for the rare times the Lobby Lookup stats service is busy. It takes about 3 minutes and needs a free Discord account (that is fortnite-api.com's sign-in, not ours).
 
 *Installing and Windows says "Windows protected your PC"? See [SmartScreen: More info → Run anyway](smartscreen.md).*
 
@@ -18,7 +18,7 @@ The animation above plays by itself. For the sharp version: **[Watch the video (
 
 ## The steps
 
-When you open Lobby Lookup without a key, this window appears. (Skipped it? Click the amber **Set up your free API key** link at the top of the app, or **Settings → Set up API key step by step**.)
+In Lobby Lookup, open **Support** (top of the window) and click the small **Advanced: own stats key** link at the very bottom. This window opens.
 
 ![The Lobby Lookup setup window](img/wizard.png)
 
@@ -74,7 +74,7 @@ Lobby Lookup fills the key in by itself, tests it and shows a green check. Press
 * **The key didn't fill in by itself.** Update to the latest version (2.1.15 fixed a bug where it never filled in). Or click **Paste key** next to the box (or click in the box and press **Ctrl+V**); it tests the key right away.
 * **"This key isn't valid."** Copy it again with the **COPY** button, so you get the whole key.
 * **Can't find #commands?** Scroll the channel list on the left of the Fortnite-API.com server.
-* Still stuck? In Lobby Lookup use **Settings → Report a bug**, or message [@ip3ngi](https://x.com/ip3ngi) on X. **Never post your API key** anywhere.
+* Still stuck? In Lobby Lookup use **Support → Report a bug**, or message [@ip3ngi](https://x.com/ip3ngi) on X. **Never post your API key** anywhere.
 
 Your key stays on your PC and is only sent to fortnite-api.com. Each person uses their own free key.
 

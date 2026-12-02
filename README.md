@@ -36,7 +36,7 @@ It never injects anything into Fortnite and never touches the game's files or an
 * Click a player name to open them on Fortnite Tracker.
 * Your own line at the top: name, kills, squad, hours and wins. When Fortnite's log has it, also the match server and your ping.
 
-**Free stats key (needed).** Set up your own free [fortnite-api.com](https://dash.fortnite-api.com/account) key once (about 3 minutes). It gives you each player's Battle Royale hours and wins, how they compare to you, and last-used input (KBM, Controller, or Touch, when the API has it). Lookups are cached for 6 hours and capped at 150 per hour. The first time you open the app, a short setup walks you through getting one (steps are also below).
+**Player stats work out of the box: no key, no account, no Discord.** Each player's Battle Royale hours and wins, how they compare to you, and last-used input (KBM, Controller, or Touch, when available) come from the Lobby Lookup stats service (lobbylookup.com), which gets them from [fortnite-api.com](https://fortnite-api.com). Lookups are cached for 6 hours and capped at 150 per hour. (Optional [advanced backup key](#advanced-your-own-stats-key-optional) below.)
 
 **Also in the app:**
 
@@ -45,16 +45,17 @@ It never injects anything into Fortnite and never touches the game's files or an
 * **Delete replays** asks for confirmation before removing the `.replay` files in that folder.
 * **Keeps up with Fortnite.** The app updates itself from GitHub (a green **Update now** button pops up when a new version is out). When a Fortnite season or patch changes how replays work, the fix ships through that same one-click update, so you never have to reinstall.
 * Custom colors in Settings, with **Reset colors to default**.
-* **Support** button at the top (also Settings → **Open Support**): help pages (key setup, video, "Windows protected your PC"), **Report a bug**, donate, and a small Testing area.
-* **Report a bug** (in Support) saves a log zip to your Desktop and opens a short form on GitHub. The zip never includes your API key, cache, or replay files.
+* **Support** button at the top (also Settings → **Open Support**): help pages ("Windows protected your PC"), **Report a bug**, **Request a feature**, donate, and a small Testing area.
+* **Report a bug** (in Support) saves a log zip to your Desktop and opens a short form on GitHub. The zip never includes your cache, saved settings, or replay files, and personal details are redacted.
+* **Request a feature** (in Support) opens a short form on GitHub. Nothing from your PC is attached. Don't paste anything private. No GitHub account? Send the idea to [@ip3ngi](https://x.com/ip3ngi) on X.
 * A green **[by ip3ngi](https://x.com/ip3ngi)** link next to the title opens the maker's X profile.
 * **Donate** at the top of the window or in Support ([Buy Me a Coffee](https://buymeacoffee.com/ip3ngi)). Completely optional.
 * Optional: minimize and close to the system tray.
-* **Reset to new user** (small link in Support → Testing) starts over like a fresh install: it removes your key, settings, cache and log (never your replays) and reopens the key setup.
+* **Reset to new user** (small link in Support → Testing) starts over like a fresh install: it removes your settings, cache and log (never your replays).
 
 ## What it looks like
 
-![Lobby Lookup with a free stats key: find a player in this match, your squad, the squad that eliminated you, and every time you were eliminated (1st, 2nd)](screenshots/with-key.png)
+![Lobby Lookup main window](screenshots/with-key.png)
 
 (Example screenshots use made-up player names and stats.)
 
@@ -71,37 +72,21 @@ Prefer no installer? `FortniteLobbyLookup-win-Portable.zip` runs from any folder
 
 ## Updates
 
-When you open the app it checks GitHub quietly. If there is a newer version, a green **Update now** button appears at the top (and the app asks "A new version is available: Update now / Later"). Update now downloads only what changed, installs, and restarts; your settings and key are kept. You can also use **Settings (the gear) -> Check for updates**, and turn the automatic check off there.
+When you open the app it checks GitHub quietly. If there is a newer version, a green **Update now** button appears at the top (and the app asks "A new version is available: Update now / Later"). Update now downloads only what changed, installs, and restarts; your settings are kept. You can also use **Settings (the gear) -> Check for updates**, and turn the automatic check off there.
 
 ![Update available: the green Update now button](screenshots/update-available.png)
 
-## Get your free stats key (needed, about 3 minutes)
+## Advanced: your own stats key (optional)
 
-Everyone sets up their own free **fortnite-api.com** key once. It's what shows *hours played, wins and last-used input* for every player, so please don't skip it. (Each person needs their own key: keys are tied to your Discord account and each key has its own limit, so one key can't be shared inside the app.)
-
-fortnite-api.com signs you in with **Discord**, so you need a free Discord account (make one at [discord.com](https://discord.com) if you don't have one).
-
-**The first time you open the app it walks you through this.** A short setup window opens with a big **Get my free key** button; after you copy your key it fills it in by itself, tests it and shows a green check. Press **Save and continue** and the stats appear. If you skip it for now, the amber **Set up your free API key** link at the top of the app (or Settings -> **Set up API key step by step**) opens it again.
-
-Doing it by hand:
-
-1. Open the app -> **Settings (the gear)** -> click **Open the key page** (or the green **Set up API key step by step**). It opens <https://dash.fortnite-api.com/account>.
-2. Click **Login via Discord** and allow it.
-3. A login code appears. It expires in about a minute, so be quick: click **COPY COMMAND**, then **Join here** and **Accept Invite** to join their Discord.
-4. In Discord, click **#commands** in the left list, paste the command into the message box and press **Enter**. Wait for "Successfully logged in".
-5. Go back to the key page: your **API key** appears (it looks like `1a2b3c4d-1234-abcd-5678-1a2b3c4d5e6f`). Copy it, paste it into Settings and press **Test**. If the page says the code expired, click **RETRY** and repeat steps 3-4.
-
-Stuck? See the [step-by-step help page](docs/api-key-help.md) (also linked from the app: **Stuck? Watch how**).
-
-Your key stays on your PC (`%APPDATA%\FortniteLobbyLookup\apikey.txt`) and is only sent to fortnite-api.com. The app is gentle with the service: one request at a time, results are remembered for 6 hours, and it stops at 150 lookups per hour (the service allows far more, per key). Each person uses their own key, so nobody shares a limit.
+Almost everyone can skip this. Stats work out of the box with no key, no account and no sign-in. If you ever want a backup for when the Lobby Lookup stats service is busy, there is a small **Advanced: own stats key** link at the very bottom of the Support window. It opens a short guided setup for your own free fortnite-api.com key (a free Discord account is needed there). Step-by-step help: [docs/api-key-help.md](docs/api-key-help.md). Your own key stays on your PC and is never sent to Lobby Lookup.
 
 ## Privacy
 
 * Replays are read from your PC and never uploaded.
-* Without a key the app makes no stats requests at all. With a key it sends the Epic account IDs of the players in your last match to fortnite-api.com to get their public stats.
+* To show stats, the app sends the Epic account IDs of the players in your last match to the Lobby Lookup stats server (lobbylookup.com), which looks up their public stats on fortnite-api.com. Nothing else is sent, and the server keeps no history (answers are only held in memory for a few hours). If you added your own backup key and the server can't be reached, the IDs go straight to fortnite-api.com instead.
 * The update check contacts GitHub only.
-* Settings, key, cache and a local log live in `%APPDATA%\FortniteLobbyLookup`. The log is only on your PC unless you send a bug report. Report a bug copies a redacted log (no API key, no Epic account IDs, no Windows user name in paths) into a zip on your Desktop — it does not upload anything by itself.
-* Uninstalling the app keeps that folder (so a reinstall keeps your key and settings). To start over, use Support → Testing → **Reset to new user**, or delete the folder.
+* Settings, cache and a local log live in `%APPDATA%\FortniteLobbyLookup`. The log is only on your PC unless you send a bug report. Report a bug copies a redacted log (no saved key, no Epic account IDs, no Windows user name in paths) into a zip on your Desktop — it does not upload anything by itself.
+* Uninstalling the app keeps that folder (so a reinstall keeps your settings). To start over, use Support → Testing → **Reset to new user**, or delete the folder.
 
 ## Support
 
@@ -114,9 +99,9 @@ Thank you for your support!
 * *"No replays found"*: turn on Record Replays in Fortnite and finish a match. Replays are in `%LOCALAPPDATA%\FortniteGame\Saved\Demos`.
 * *"Newest replay is still being recorded"*: Fortnite is still writing the current match. The app shows the previous one and refreshes when it finishes.
 * *A yellow "Format check" banner after a Fortnite update*: Fortnite changed its replay format; some columns may be wrong until the app is updated. Use Check for updates.
-* *Stats show a dash*: set up your free key (above), or the player's stats are private.
+* *Stats show a dash, or say "temporarily unavailable"*: the stats service is busy for a moment, or that player's stats are private. Press Refresh in a few minutes.
 * *"Windows protected your PC" when installing*: click **More info**, then **Run anyway** ([pictures](docs/smartscreen.md)).
-* *Something else went wrong*: **Support** (top of the window) → **Report a bug**. That saves a zip to your Desktop and opens a short form on GitHub. Drag the zip onto the page and describe what happened. Don't paste your API key. If you don't have a GitHub account, send the same zip to [@ip3ngi](https://x.com/ip3ngi) on X.
+* *Something else went wrong*: **Support** (top of the window) → **Report a bug**. That saves a zip to your Desktop and opens a short form on GitHub. Drag the zip onto the page and describe what happened. Don't paste anything private. If you don't have a GitHub account, send the same zip to [@ip3ngi](https://x.com/ip3ngi) on X.
 
 ## License
 
